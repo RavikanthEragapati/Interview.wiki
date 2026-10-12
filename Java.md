@@ -96,13 +96,60 @@
 # Collections
 
 1. HashSet & TreeSet (Set Interface)
+
+```java
+        Set<Character> ch = new HashSet();
+        ch.add('a');
+        ch.remove('a');
+        ch.contains('a');
+        ch.isEmpty();
+        ch.size();
+        Character[] alternative = ch.toArray(new Character[0]);
+```
+
 2. HashMap & TreeMap (Map Interface)
+```java
+        Map<String,String> aMap = new HashMap<>();
+        aMap.put("abc", "123");
+        aMap.get("abc");
+        aMap.remove("abc");
+        aMap.containsKey("abc");
+        aMap.size();
+        for (Map.Entry<String, Integer> entry : map.entrySet()) {
+            String key = entry.getKey();
+            Integer value = entry.getValue();
+            
+            System.out.println("Key: " + key + ", Value: " + value);
+        }
+```
 3. ArrayList (List Interface)
+```java
+        List<String> aList = new ArrayList();
+        aList.add("asf");
+        aList.get(0);
+        aList.getFirst();
+        aList.getLast();
+        aList.remove("asf");
+        aList.remove(0);
+        aList.removeFirst();
+        aList.removeLast();
+        aList.size();
+        aList.sort(null);
+```
 4. LinkedList / ArrayDeque (Queue & Deque Interfaces)
+
 5. PriorityQueue (Queue Interface)
 
 ---
 **HINTS TO REMEMBER**
+
+* Collections.swap(aList, 0, 0);
+* Collections.replaceAll(null, null, null);
+* Collections.max(null);
+* Collections.min(null);
+* Collections.copy(null, null);
+* Collections.indexOfSubList(aList, alt);
+
 **Sorting:**
 
 * Collections.sort(list); — Sorts an ArrayList in natural ascending order.
@@ -117,6 +164,7 @@
 
 * Collections.reverse(list); — Reverses elements in-place.
 * Collections.frequency(list, target); — Counts occurrences of an element.
+
 
 **Primitive Wrapper Conversions:**
 
