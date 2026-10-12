@@ -75,6 +75,7 @@ java.util -> Collections, ArrayList, HashMap, LinkedList, UUID, TimeZone, Object
 ---
 
 # Math
+
 * Math.random()
 * Math.max(a,b)
 * Math.min(a,b)
@@ -91,6 +92,7 @@ java.util -> Collections, ArrayList, HashMap, LinkedList, UUID, TimeZone, Object
 ---
 
 # Collections
+
 
 
 
