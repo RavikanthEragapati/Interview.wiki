@@ -103,6 +103,68 @@
 # File
 
 **Read File:**
+```java
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.List;
 
+String content = Files.readString(Path.of("input.txt"));
+
+// OR
+
+List<String> lines = Files.readAllLines(Path.of("input.txt"));
+for (String line : lines) {
+    // Process each line
+}
+
+```
 
 **Write File:**
+
+```java
+import java.nio.file.Files;
+import java.nio.file.Path;
+import java.util.List;
+
+// Write a full string
+Files.writeString(Path.of("output.txt"), "Hello, Interviewer!");
+
+// Write a list of lines
+List<String> lines = List.of("Line 1", "Line 2", "Line 3");
+Files.write(Path.of("output.txt"), lines);
+
+```
+
+# Native HTTP Connection 
+
+```java
+
+import java.net.URI;
+import java.net.http.HttpClient;
+import java.net.http.HttpRequest;
+import java.net.http.HttpResponse;
+
+public class HttpPostExample {
+    public static void main(String[] args) throws Exception {
+        HttpClient client = HttpClient.newHttpClient();
+
+        String jsonPayload = "{\"name\": \"Interviewee\", \"score\": 100}";
+
+        HttpRequest request = HttpRequest.newBuilder()
+                .uri(URI.create("https://httpbin.org/post"))
+                .header("Content-Type", "application/json")
+                .header("Accept", "application/json")
+                .POST(HttpRequest.BodyPublishers.ofString(jsonPayload))
+                .build();
+
+        HttpResponse<String> response = client.send(
+                request, 
+                HttpResponse.BodyHandlers.ofString()
+        );
+
+        System.out.println("Status Code: " + response.statusCode());
+        System.out.println("Response Body: " + response.body());
+    }
+}
+
+```
