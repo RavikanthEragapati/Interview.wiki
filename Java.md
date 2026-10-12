@@ -95,8 +95,33 @@
 
 # Collections
 
+1. HashSet & TreeSet (Set Interface)
+2. HashMap & TreeMap (Map Interface)
+3. ArrayList (List Interface)
+4. LinkedList / ArrayDeque (Queue & Deque Interfaces)
+5. PriorityQueue (Queue Interface)
 
+---
+**HINTS TO REMEMBER**
+**Sorting:**
 
+* Collections.sort(list); — Sorts an ArrayList in natural ascending order.
+* Collections.sort(list, Collections.reverseOrder()); — Sorts in descending order.
+* Arrays.sort(arr); — Sorts primitive arrays efficiently (O(N \log N)).
+
+**Searching:**
+
+* Collections.binarySearch(list, key); — Fast lookup on a sorted list (O(\log N)).
+
+**Reversing & Shuffling:**
+
+* Collections.reverse(list); — Reverses elements in-place.
+* Collections.frequency(list, target); — Counts occurrences of an element.
+
+**Primitive Wrapper Conversions:**
+
+* List<Integer> list = Arrays.asList(1, 2, 3); (Fixed-size).
+* List.of(1, 2, 3); (Java 9+, Immutable).
 
 ---
 
